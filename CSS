@@ -1,0 +1,21 @@
+body {
+	display: grid;
+	place-content: center;
+	text-align: center;
+	background-color: burlywood;
+	font-family: 'Segoe UI', Tahoma, sans-serif;
+	color: #332211;
+}
+
+img {
+	margin: auto
+}
+
+img {
+	border-radius: 10%;
+}
+
+.images:hover {
+	transform: translateY(-5px) !important;
+	transition: 1s !important;
+}
